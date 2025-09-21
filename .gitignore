@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+backend/server.log
+frontend/frontend.log
+
+# Env & credentials (DO NOT COMMIT)
+.env
+*/.env
+*.pem
+*.key
+*.csv
+BedrockAPIKey*.csv
+web-key.pem
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
